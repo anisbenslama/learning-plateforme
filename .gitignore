@@ -1,0 +1,45 @@
+# Node
+node_modules/
+npm-debug.log
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+.venv
+venv/
+
+# Next.js
+.next/
+out/
+build/
+
+# Docker
+*.log
+*.pid
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data
+*.db
+*.sqlite
+infrastructure/*/data/
+services/*/logs/
+
+# Secrets
+*.pem
+*.key
+*.crt
